@@ -3,7 +3,6 @@ spring:
     import:
       - aws-secretsmanager:/secret/algashop/notifications/database?prefix=notifications.secrets.datasource.
       - aws-parameterstore:/config/algashop/notifications?prefix=notifications.params
-      - aws-secretsmanager:/secret/algashop/notifications/database?prefix=notifications.secrets
       - aws-parameterstore:/config/algashop/shared?prefix=shared.params
   cloud:
     aws:
